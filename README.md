@@ -1,157 +1,77 @@
 <div align="center">
 
-# 👋 Hi, I'm Matías Miguez
+# Hi, I'm Matías Miguez
 
-**Software Systems Engineer** | Aerospace & Space Programs Specialist | 🚀 Building Critical Systems
+**Software Systems Engineer** · Aerospace & Space Programs · Barcelona, Spain
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/matiasmiguez)
-[![Tech Blog](https://img.shields.io/badge/Tech%20Blog-12100E?style=for-the-badge&logo=github&logoColor=white)](https://matiaspakua.github.io/tech.notes.io/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matiaspakua@gmail.com)
-
-</div>
-
-
-
-## 🚀 About Me
-
-Software Systems Engineer with extensive experience developing complex solutions for **space programs and aerospace industry**. Currently working at **iXrev Solutions**, focusing on aerospace software and satellite engineering. Passionate about **technical leadership**, **quality assurance**, and continuous learning.
-
-📍 Based in **Barcelona, Catalonia, Spain**  
-
-
-## 💼 Core Expertise
-
-### Software Systems Engineering
-- Architecture design for **critical systems** and **information systems**
-- **Hardware-software integration** for flight control systems
-- End-to-end software development lifecycle management
-
-### Verification & Validation (V&V)
-- Comprehensive **V&V practices** for complex software systems
-- **Flight control systems** verification
-- **QA automation** and testing frameworks
-
-### Technical Leadership
-- Product ownership and **product management**
-- Team guidance and **agile methodologies**
-- Process improvement and **DevSecOps** practices
-
-## 🛠️ Tech Stack
-
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Frameworks & Libraries
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-
-### DevOps & Cloud
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### CI/CD & Testing
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robot-framework&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-
-### AI & Productivity Tools
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-8957E5?style=for-the-badge&logo=github-copilot&logoColor=white)
-![Perplexity](https://img.shields.io/badge/Perplexity-000000?style=for-the-badge&logo=perplexity&logoColor=088F8F)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-
-
-## 📚 Featured Projects
-
-### [📝 tech.notes.io](https://github.com/matiaspakua/tech.notes.io) ⭐ 29
-**Personal blog** about technology, software engineering, testing, and leadership development. Comprehensive documentation covering DevSecOps, QA automation, software architecture, and continuous learning practices.
-
-🔗 **Live Blog:** [matiaspakua.github.io/tech.notes.io](https://matiaspakua.github.io/tech.notes.io/)  
-📌 Topics: `software-engineering` `software-testing` `leadership-development` `technology`
-
-
-### [🤖 ml-demo-project](https://github.com/matiaspakua/ml-demo-project)
-Cloud computing solutions demonstration with **MLOps practices**. Showcases integration of machine learning models with cloud infrastructure for scalable deployments.
-
-🔧 **Stack:** `Python` `Flask` `Docker` `pytest` `DevOps` `MLOps`
-
-
-### [🏦 cash_card_springboot](https://github.com/matiaspakua/cash_card_springboot)
-**REST API** application built with Spring Boot, demonstrating **Test-Driven Development (TDD)** practices. Clean architecture implementation for financial services.
-
-🔧 **Stack:** `Java` `Spring Boot` `TDD` `REST API` `JUnit`
-
-
-### [✅ verificador_agenda_disponibilidad](https://github.com/matiaspakua/verificador_agenda_disponibilidad)
-Java project demonstrating **TDD with JUnit**. Practical implementation of availability checking logic with comprehensive test coverage.
-
-🔧 **Stack:** `Java` `JUnit` `TDD` `Unit Testing`
-
-
-### [💻 Notaire - Sistema de gestion notarial](https://github.com/matiaspakua/notaire)
-
-
-🔧 **Focus:** `Java` `Algorithms` `Problem Solving` `Code Quality`
-
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=matiaspakua&theme=radical&hide_border=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/matiasmiguez)
+[![Blog](https://img.shields.io/badge/Blog-12100E?style=flat&logo=github&logoColor=white)](https://matiaspakua.github.io/tech.notes.io/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:matiaspakua@gmail.com)
 
 </div>
 
-## 🎯 Current Focus
+---
 
-- 🤖 Exploring **AI/ML applications** in software engineering and aerospace
-- 📚 Deepening expertise in **cloud-native architectures** and **satellite systems**
-- 🔒 Advancing knowledge in **system and software architecture** and **software quality** practices
-- 🚀 Contributing to **Barcelona's tech ecosystem** through community engagement
-- 📖 Complete **Master's in Technology Management** at La Salle BCN
+## About Me
 
+Software Systems Engineer with 10+ years of experience building **critical systems for space programs and aerospace**. Currently at **iXrev Solutions**, working on satellite engineering and flight software platforms. Passionate about software architecture, quality assurance, and technical leadership.
 
-## 🎓 Education & Certifications
+- 📍 Barcelona, Catalonia, Spain
+- 💼 Senior roles at **INVAP** (space missions), **K-LAGAN** (enterprise cloud), **VU Inc.** (fraud prevention)
+- 🎓 Master's in Technology Management & Digital Innovation (La Salle Barcelona, 2025)
+- 🌐 Spanish (Native) · English (B2) · Italian (B1)
 
+## Tech Stack
 
-🎓 **Master Mcs in Technology Management and digital Innovation (laSalle Barcelona)** (2025)
+| Category | Technologies |
+|----------|-------------|
+| **Languages** | Java, Python, JavaScript/TypeScript |
+| **Frameworks** | Spring Boot, FastAPI, Flask |
+| **Cloud & DevOps** | Docker, Kubernetes, AWS, Azure, GitHub Actions |
+| **Testing** | JUnit 5, Selenium, Robot Framework, pytest |
+| **AI/ML** | GitHub Copilot, OpenAI |
 
-🎓 **Software Engineering Specialist (UCA, Buenos Aires)** (2022)  
+## Featured Projects
 
-🎓 **Bachelor's degree in Information Systems Engineering (2012), FASTA**
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [**tech.notes.io**](https://github.com/matiaspakua/tech.notes.io) | Personal tech blog on software engineering, QA, and leadership | `Jekyll` `GitHub Pages` |
+| [**orquestador_workflows**](https://github.com/matiaspakua/orquestador_workflows) | Microservices-based workflow orchestration POC | `Python` `Cloud` `Event-Driven` |
+| [**notaire**](https://github.com/matiaspakua/notaire) | Modernizing a Java project with AI and microservices | `Java` `GenAI` `Claude Code` |
+| [**ml-demo-project**](https://github.com/matiaspakua/ml-demo-project) | Cloud computing & MLOps demonstration | `Python` `Flask` `Docker` |
+| [**cash_card_springboot**](https://github.com/matiaspakua/cash_card_springboot) | REST API with Spring Boot and TDD practices | `Java` `Spring Boot` `JUnit` |
+| [**microgpt**](https://github.com/matiaspakua/microgpt) | MicroGPT implementation based on Karpathy's approach | `Python` |
 
-🌐 Languages: **Spanish** (Native) - **English** (B2) - **Italian** (B1)
-
-📜 **Continuous Learning:** WeAreDevelopers World Congress Berlin 2024, Barcelona Java Users Group
-
-
-## 🌟 Professional Highlights
-
-- 💼 **Senior Software Engineer** at **K-LAGAN** - Enterprise cloud solutions for AXA Partners
-- 🔧 **Technical Lead** at **VU Inc.** - Fraud prevention platform development
-- 🛰️ **Product Owner & Test Lead** at **INVAP** - Flight software platforms for space missions
-- 📊 **20+ technical sessions** attended at WeAreDevelopers World Congress Berlin 2024
-- 📝 Active atendee to **Barcelona Java Users Group** meetups
-- 🔒 Published comprehensive series on **DevSecOps from QA perspective**
-
-
-## 🤝 Let's Connect
-
-I'm always open to discussing **software architecture**, **aerospace technology**, **quality assurance**, or **technical leadership**. Feel free to reach out!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/matiasmiguez)
-[![Tech Blog](https://img.shields.io/badge/Tech_Blog-Visit-12100E?style=for-the-badge&logo=github)](https://matiaspakua.github.io/tech.notes.io/)
-
+## GitHub Stats
 
 <div align="center">
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=matiaspakua&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 
-**⭐️ From [matiaspakua](https://github.com/matiaspakua) | ...es todo un tema!** 🚀
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=matiaspakua&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=matiaspakua&theme=tokyonight&hide_border=true)
+
+</div>
+
+## Experience
+
+- **Senior Software Engineer** — iXrev Solutions · Aerospace software & satellite engineering
+- **Senior Software Engineer** — K-LAGAN · Enterprise cloud solutions for AXA Partners
+- **Technical Lead** — VU Inc. · Fraud prevention platform
+- **Product Owner & Test Lead** — INVAP · Flight software for space missions
+
+## Let's Connect
+
+Always open to discussing **software architecture**, **aerospace technology**, **quality assurance**, or **technical leadership**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/matiasmiguez)
+[![Blog](https://img.shields.io/badge/Blog-Visit-12100E?style=flat&logo=github)](https://matiaspakua.github.io/tech.notes.io/)
+
+---
+
+<div align="center">
+
+Built by [@matiaspakua](https://github.com/matiaspakua) · es todo un tema!
 
 </div>
