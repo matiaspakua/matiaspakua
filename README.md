@@ -2,7 +2,7 @@
 
 # Hi, I'm Matías Miguez
 
-**Senior Software Architect & AI Engineer** · Aerospace · AI-Powered Tools · Barcelona
+** Software engineer & AI integration Engineer** · AI-Powered Tools · Barcelona
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/matiasmiguez)
 [![Blog](https://img.shields.io/badge/Blog-12100E?style=flat&logo=github&logoColor=white)](https://matiaspakua.github.io/tech.notes.io/)
