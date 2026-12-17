@@ -24,18 +24,6 @@ My expertise covers:
 
 📍 Barcelona, Spain · 🌐 Spanish (Native) · English (B2) · Italian (B1)
 
-## Tech Stack
-
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | Java, Python, JavaScript/TypeScript, C/C++ |
-| **Frameworks** | Spring Boot, FastAPI, Flask, Angular |
-| **AI/ML** | Claude Code, Cursor, GitHub Copilot, OpenCode, Gemini CLI, Agentic AI |
-| **Cloud & DevOps** | Docker, Kubernetes, AWS, Azure, OpenShift, GitHub Actions, GitLab CI |
-| **Testing** | JUnit, Mockito, Selenium, Robot Framework, pytest, JMeter |
-| **Databases** | PostgreSQL, MongoDB, Oracle, InfluxDB |
-| **Other** | Linux, gRPC, REST APIs, UML, PlantUML, Ansible, Grafana |
-
 ## Experience
 
 | Period | Role | Company |
@@ -52,12 +40,9 @@ My expertise covers:
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**tech.notes.io**](https://github.com/matiaspakua/tech.notes.io) | Tech blog on software engineering, QA, and leadership | `Jekyll` `GitHub Pages` |
-| [**orquestador_workflows**](https://github.com/matiaspakua/orquestador_workflows) | Microservices-based workflow orchestration POC | `Python` `Cloud` `Event-Driven` |
-| [**notaire**](https://github.com/matiaspakua/notaire) | Java project modernized with AI and microservices | `Java` `GenAI` `Claude Code` |
-| [**ml-demo-project**](https://github.com/matiaspakua/ml-demo-project) | Cloud computing & MLOps demonstration | `Python` `Flask` `Docker` |
-| [**cash_card_springboot**](https://github.com/matiaspakua/cash_card_springboot) | REST API with Spring Boot and TDD practices | `Java` `Spring Boot` `JUnit` |
-| [**microgpt**](https://github.com/matiaspakua/microgpt) | MicroGPT implementation based on Karpathy's approach | `Python` |
+| [**Notaire**](https://github.com/matiaspakua/notaire) | Java project modernized with AI and microservices | `Java` `GenAI` `Claude Code` |
+| [**Tech Notes**](https://github.com/matiaspakua/tech.notes.io) | Personal blog about technology, courses, books, and related topics | `Jekyll` `GitHub Pages` |
+| [**ML Demo**](https://github.com/matiaspakua/ml-demo-project) | Cloud computing and MLOps demonstration | `Python` `Cloud` `MLOps` |
 
 ## Education
 
